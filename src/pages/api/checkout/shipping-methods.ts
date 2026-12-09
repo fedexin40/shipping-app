@@ -53,7 +53,7 @@ export default async function handler(
           height: 10,
           weight: 1,
         },
-        requested_carriers: ["fedex", "estafeta", "dhl", "ups"],
+        requested_carriers: ["fedex", "estafeta", "dhl", "ups", "paquetexpress"],
       },
     };
 

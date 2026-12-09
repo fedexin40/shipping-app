@@ -242,7 +242,7 @@ const orderConfirmedHandler: NextApiHandler = async (req, res) => {
                 height: 10,
                 weight: 1
               },
-              requested_carriers: ["fedex", "estafeta", "dhl", "ups"]
+              requested_carriers: ["fedex", "estafeta", "dhl", "ups", "paquetexpress"]
             }
           }
           console.log('Create another quotation')
